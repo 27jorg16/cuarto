@@ -1,0 +1,30 @@
+a) Para implementar la Gestión de Problemas basada en ITIL en la OGTI (OGIT), se deben tener en cuenta las siguientes condiciones y recursos:
+
+1. **Políticas y Procedimientos**: Establecer políticas y procedimientos claros para la gestión de problemas, incluyendo la definición de roles y responsabilidades, flujos de trabajo y escalación.
+
+2. **Personal y Capacitación**: Contar con personal capacitado en la gestión de problemas, incluyendo analistas y especialistas en la resolución de problemas técnicos.
+
+3. **Herramientas de Gestión de Problemas**: Implementar una herramienta de gestión de problemas que permita registrar, seguir y analizar problemas de manera eficiente.
+
+4. **Categorización y Priorización**: Definir una estructura de categorización y priorización de problemas para asignar niveles de severidad y prioridad.
+
+5. **Base de Conocimiento**: Mantener una base de conocimiento actualizada con soluciones y resoluciones previas para problemas recurrentes.
+
+6. **Comunicación Efectiva**: Establecer canales de comunicación efectiva con los usuarios y equipos técnicos para la identificación y notificación de problemas.
+
+7. **Monitoreo y Análisis de Tendencias**: Implementar sistemas de monitoreo para identificar tendencias y patrones en la ocurrencia de problemas.
+
+8. **Registros Detallados**: Registrar de manera detallada los problemas, incluyendo descripción, fecha, hora y personas afectadas.
+
+9. **Análisis de Causa Raíz**: Contar con métodos y técnicas para realizar un análisis de causa raíz efectivo que permita identificar las razones subyacentes de los problemas.
+
+10. **Retroalimentación y Mejora Continua**: Fomentar la retroalimentación de los equipos de soporte y usuarios para mejorar continuamente el proceso de gestión de problemas.
+
+La implementación de la Gestión de Problemas requiere una estructura organizativa sólida, políticas y procedimientos claros, personal capacitado y herramientas eficaces para identificar, analizar y resolver problemas de manera eficiente.
+
+c) Cuadro de Proceso para la Propuesta de Gestión de Problemas:
+{
+      nombre:"productodeprueba"
+      precio:"5000"
+}
+
